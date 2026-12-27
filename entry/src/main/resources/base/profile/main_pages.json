@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LiveRoomPage",
+    "pages/SearchPage",
+    "pages/SettingsPage",
+    "pages/HistoryPage",
+    "pages/WebLoginPage",
+    "pages/MultiViewPage",
+    "pages/IptvPage",
+    "pages/WebDavPage"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "PureLive HarmonyOS Module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "PureLive Main Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "PureLive"
+    },
+    {
+      "name": "internet_reason",
+      "value": "Required for fetching live streams, IPTV playlists, and real-time danmaku"
+    }
+  ]
+}

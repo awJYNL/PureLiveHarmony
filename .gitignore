@@ -1,0 +1,12 @@
+.hvigor/
+.idea/
+oh_modules/
+entry/oh_modules/
+entry/build/
+build/
+dist/
+build-profile.local.json5
+local.properties
+*.hap
+*.hsp
+*.app
